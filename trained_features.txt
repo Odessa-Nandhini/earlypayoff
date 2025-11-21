@@ -1,0 +1,12 @@
+loan_amount
+term_months
+credit_score
+annual_income
+DTI
+rate_spread
+income_to_dti
+loan_type_Mortgage
+loan_type_Personal
+state_FL
+state_NY
+state_TX
